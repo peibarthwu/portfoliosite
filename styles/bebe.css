@@ -1,0 +1,39 @@
+/* @import url('https://fonts.googleapis.com/css2?family=Azeret+Mono:wght@200;600&display=swap'); */
+
+html,
+body {
+  margin: 0;
+  background-color: rgb(255, 255, 255);
+  color: rgb(0, 0, 0);
+  max-width: 500px;
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+  font-family: "Helvetica", "Arial", sans-serif;
+  font-size: 10px;
+}
+
+/* mobile */
+@media (max-width: 700px) {
+
+  html,
+  body {
+    max-width: none;
+    margin-left: 10px;
+    margin-right: 10px;
+  }
+
+}
+
+.container {
+  margin-top: 40px;
+}
+
+video, img {
+    width: 100%;
+    padding-top: 10px;
+}
+
+img {
+    max-width: 600px;
+}
