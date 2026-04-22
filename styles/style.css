@@ -13,14 +13,12 @@ body {
 
 /* mobile */
 @media (max-width: 700px) {
-
   html,
   body {
     max-width: none;
     margin-left: 10px;
     margin-right: 10px;
   }
-
 }
 
 p {
@@ -80,13 +78,12 @@ a {
 }
 
 .emphasized {
-  background-color:rgb(169, 169, 169);
+  background-color: rgb(169, 169, 169);
   color: purple;
   text-decoration: underline;
   font-weight: 600;
   width: fit-content;
 }
-
 
 .background img {
   mix-blend-mode: color-dodge;
@@ -106,29 +103,26 @@ a {
 
 .project {
   margin-bottom: 50px;
-
 }
 
-.subitem{
+.subitem {
   display: flex;
   flex-direction: row;
   gap: 10px;
 
   text-transform: uppercase;
-
 }
 
-.uppercase{
-      /* font-weight: bold; */
+.uppercase {
+  /* font-weight: bold; */
 }
 
-.secret{
-  color:  rgb(0, 0, 0);
+.secret {
+  color: rgb(0, 0, 0);
   position: fixed;
   bottom: 0;
   right: 0;
 }
-
 
 .link-list a {
   color: blue;
@@ -136,14 +130,14 @@ a {
 }
 
 .secretlink {
-    color: white;
+  color: blue;
 }
 
 .secretlink:hover {
-    color: blue;
+  color: rgb(233, 233, 233);
 }
 
-.alert{
+.alert {
   margin-top: 20px;
   color: red;
 }

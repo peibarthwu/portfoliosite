@@ -1,6 +1,6 @@
 // vite.config.js
-import { resolve } from 'path'
-import { defineConfig } from 'vite'
+import { resolve } from 'path';
+import { defineConfig } from 'vite';
 
 export default defineConfig({
   build: {
@@ -8,9 +8,13 @@ export default defineConfig({
       input: {
         main: resolve(__dirname, 'index.html'),
         chicken: resolve(__dirname, 'chicken.html'),
-        silenceisgolden: resolve(__dirname, 'marysgovernance.html'),
+        marysgovernance: resolve(__dirname, 'marysgovernance.html'),
+        silenceisgolden: resolve(__dirname, 'silenceisgolden.html'),
+        bebescave: resolve(__dirname, 'bebescave.html'),
+        worksonpaper: resolve(__dirname, 'worksonpaper.html'),
+        statementonvandalism: resolve(__dirname, 'vandalism.html'),
         // nested: resolve(__dirname, 'portfolio/index.html'),
       },
     },
   },
-})
+});

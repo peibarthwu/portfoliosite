@@ -2,53 +2,59 @@
 
 <head>
     <title>Bebe Cleaver</title>
-    <link rel="stylesheet" href="styles/bebe.css">
-    <link rel="stylesheet" href="styles/marys-intro.css">
+    <link rel="stylesheet" href="styles/bebe.css" />
+    <link rel="stylesheet" href="styles/marys-intro.css" />
+    <link rel="stylesheet" href="styles/carousel.css" />
 
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
 </head>
 
 <body>
     <div class="container">
-
-
-        <div class="content ">
-
+        <div class="content">
             <div class="marys-intro">
                 <a href="/marysgovernance.html">
-                <img src="/public/mary/coatofarms.png" style="max-width: 200px; padding-top: 10px;" />
-                <h1 class="uppercase">Mary's Governance</h1>
+                    <img src="/public/mary/logo.png" />
+                    <h1 class="uppercase">Mary's Governance</h1>
                 </a>
-                <p>
-                    69 Wooster Street
-                </p>
-                <p>
-                    New York, NY
-                </p>
+                <p>Wooster Street</p>
+                <p>New York, NY</p>
             </div>
 
             <div class="base">
-                <h1>
-                    Bebe's Cave
-                </h1>
-                <p>
-                    Mary's Governance, 2026 #bebecleaver
-                </p>
-                <img src="bebe/figure2.jpg" />
-                <img src="bebe/smile1.png" />
-                <img src="bebe/figure3.jpg" />
-                <img src="bebe/aim.png" />
-                <img src="bebe/figure1.jpg" />
-                <img src="bebe/yell.png" />
-               
+                <h1>Bebe Cleaver - Bebe's Cave</h1>
+                <p>2026</p>
+
+                <div class="carousel" id="carousel">
+                    <div class="carousel-track">
+                        <div class="slide active">
+                            <img src="bebe/figure2.jpg" />
+                        </div>
+                        <div class="slide">
+                            <img src="bebe/smile1.png" />
+                        </div>
+                        <div class="slide">
+                            <img src="bebe/figure3.jpg" />
+                        </div>
+                        <div class="slide">
+                            <img src="bebe/stick.jpg" />
+                        </div>
+                        <div class="slide">
+                            <img src="bebe/figure1.jpg" />
+                        </div>
+                        <div class="slide">
+                            <img src="bebe/crayon.png" />
+                        </div>
+                    </div>
+
+                    <button class="carousel-btn prev">‹</button>
+                    <button class="carousel-btn next">›</button>
+                </div>
             </div>
         </div>
-
-
     </div>
-
 </body>
-<!-- <script src="main.js" type="module"></script> -->
+<script src="carousel.js" type="module"></script>
 
 </html>

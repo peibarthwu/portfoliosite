@@ -1,39 +1,62 @@
-/* @import url('https://fonts.googleapis.com/css2?family=Azeret+Mono:wght@200;600&display=swap'); */
-
 html,
 body {
   margin: 0;
-  background-color: rgb(255, 255, 255);
-  color: rgb(0, 0, 0);
+  color: rgb(255, 255, 255);
+  background-color: rgb(26, 26, 26);
   max-width: 500px;
   display: block;
   margin-left: auto;
   margin-right: auto;
-  font-family: "Helvetica", "Arial", sans-serif;
-  font-size: 10px;
+  font-family: 'Helvetica', 'Arial', sans-serif;
+  font-size: 11px;
+  font-weight: 100;
 }
 
 /* mobile */
 @media (max-width: 700px) {
-
   html,
   body {
     max-width: none;
     margin-left: 10px;
     margin-right: 10px;
   }
-
 }
 
 .container {
-  margin-top: 40px;
+  margin-top: 20px;
 }
 
-video, img {
-    width: 100%;
-    padding-top: 10px;
+video,
+img {
+  width: 100%;
 }
 
 img {
-    max-width: 600px;
+  max-width: 600px;
+}
+
+h1 {
+  text-transform: uppercase;
+  margin: 0;
+  /* font-size: 18px; */
+  font-size: 11px;
+
+  font-weight: 800;
+}
+
+.interview {
+  background-color: white;
+  color: black;
+  padding: 2px;
+  margin-bottom: 60px;
+  font-weight: 400;
+  font-size: 14px;
+
+  div {
+    margin-top: 20px;
+  }
+
+  p {
+    margin: 0;
+  }
 }
