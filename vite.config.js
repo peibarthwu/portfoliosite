@@ -13,6 +13,8 @@ export default defineConfig({
         bebescave: resolve(__dirname, 'bebescave.html'),
         worksonpaper: resolve(__dirname, 'worksonpaper.html'),
         statementonvandalism: resolve(__dirname, 'vandalism.html'),
+        grandguignol: resolve(__dirname, 'grandguignol.html'),
+        notFound: resolve(__dirname, '404.html'),
         // nested: resolve(__dirname, 'portfolio/index.html'),
       },
     },
